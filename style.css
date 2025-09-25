@@ -35,7 +35,7 @@ li:hover{
     color:white;
 }
 .hero-section{
-    background-image: url('banner.jpeg');
+    background-image: url("banner.jpeg");
     background-repeat: no-repeat;
     background-size:cover ;
     height: 85vh;
